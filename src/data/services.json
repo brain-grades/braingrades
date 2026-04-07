@@ -1,0 +1,78 @@
+{
+  "sectionTitle": "Transform Education with AI",
+  "sectionDescription": "Smart tools designed to streamline institutional management and enhance the student learning journey.",
+  "bentoItems": [
+    {
+      "id": 1,
+      "title": "Live 24/7 Dashboard",
+      "description": "Get real-time visibility into student performance and institutional metrics anytime, anywhere with our comprehensive monitoring hub.",
+      "icon": "LayoutDashboard",
+      "image": "https://d3vmvj34imavjj.cloudfront.net/web/Onboarding.png",
+      "colSpan": "md:col-span-6 lg:col-span-6",
+      "type": "featured"
+    },
+    {
+      "id": 2,
+      "title": "AI-Powered Recommendations",
+      "description": "Our intelligence engine suggests personalized paths to ensure student success based on unique learning patterns.",
+      "icon": "Bot",
+      "image": "/ai.jpg",
+      "colSpan": "md:col-span-6 lg:col-span-6",
+      "type": "standard"
+    },
+    {
+      "id": 3,
+      "title": "Personalized Onboarding",
+      "description": "Tailored welcome journeys for every student and educator to ensure a smooth transition to our ecosystem.",
+      "icon": "UserPlus",
+      "image": "/onboard.jpg",
+      "colSpan": "md:col-span-6 lg:col-span-6",
+      "type": "standard"
+    },
+    {
+      "id": 4,
+      "title": "Biannual Academic Summaries",
+      "description": "Detailed reports every six months highlighting growth, achievements, and focus areas for stakeholders.",
+      "icon": "FileText",
+      "image": "/report.jpg",
+      "colSpan": "md:col-span-6 lg:col-span-6",
+      "type": "small"
+    },
+    {
+      "id": 5,
+      "title": "Fee Management",
+      "description": "Automate fee collection, generate digital receipts, and send automated reminders to parents directly through the ERP.",
+      "icon": "CreditCard",
+      "image": "/fee.png",
+      "colSpan": "md:col-span-6 lg:col-span-6",
+      "type": "small"
+    },
+    {
+      "id": 6,
+      "title": "Online Classes",
+      "description": "Conduct seamless virtual classrooms with integrated video conferencing, screen sharing.",
+      "icon": "Video",
+      "image": "/class.jpg",
+      "colSpan": "md:col-span-6 lg:col-span-6",
+      "type": "highlight"
+    },
+    {
+      "id": 7,
+      "title": "Global Events & Notices",
+      "description": "Keep your entire community connected with global updates, campus announcements, and upcoming events.",
+      "icon": "Globe",
+      "image": "https://d3vmvj34imavjj.cloudfront.net/web/Notices.png",
+      "colSpan": "md:col-span-6 lg:col-span-6",
+      "type": "standard"
+    },
+    {
+      "id": 8,
+      "title": "Attendance Record",
+      "description": "Effortless tracking of student participation and engagement with automated reporting for administrators.",
+      "icon": "Calendar",
+      "image": "/attendance.jpg",
+      "colSpan": "md:col-span-6 lg:col-span-6",
+      "type": "small"
+    }
+  ]
+}

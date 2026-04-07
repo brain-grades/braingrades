@@ -1,0 +1,12 @@
+{
+  "companyName": "BrainGrades",
+  "badge": "AI-Powered Education Platform",
+  "headline": "Elevating Academic Paths with Personalized AI Insights",
+  "subheadline": "Revolutionize your institution with pioneering AI solutions. Personalized insights, timely alerts, and intuitive dashboards that propel academic success.",
+  "ctaText": "Request a Demo",
+  "heroImage": "https://d3vmvj34imavjj.cloudfront.net/web/dashboard_main_1.png",
+  "stats": [
+    { "value": "10+", "label": "Partner Schools" },
+    { "value": "5,000+", "label": "Active Students" }
+  ]
+}

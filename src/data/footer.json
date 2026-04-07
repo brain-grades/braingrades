@@ -1,0 +1,21 @@
+{
+  "brand": "BrainGrades",
+  "description": "Revolutionizing education with AI-powered insights and personalized learning experiences. Empowering students, teachers, and parents to achieve academic excellence together.",
+  "contact": {
+    "visitUs": {
+      "title": "Visit Us",
+      "address": "Office No. 1203, 12th Floor, Gaur City Mall, Sector 4, Greater Noida West, Uttar Pradesh – 201318, India"
+    },
+    "emailUs": {
+      "title": "Email Us",
+      "email": "admin@braingrades.com"
+    },
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/braingrades/"
+    }
+  },
+  "links": {
+    "Company": ["Our Story", "Careers", "Support"]
+  },
+  "copyright": "© 2026 BrainGrades. Empowering Academic Excellence."
+}
